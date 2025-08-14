@@ -1,9 +1,15 @@
 function reverseArray<T>(arr: T[]): T[] {
-    return arr.reverse();
+    let result: T[] = [];
+
+    for (let i = arr.length - 1; i >= 0; i--) {
+        result.push(arr[i]!);
+    }
+
+    return result;
 }
 
-const numbers = reverseArray<number>([1, 2, 3]);
+let numbers = reverseArray<number>([1, 2, 3]);
 console.log(numbers);
 
-const words = reverseArray<string>(['a', 'b', 'c']);
+let words = reverseArray<string>(['a', 'b', 'c']);
 console.log(words);
